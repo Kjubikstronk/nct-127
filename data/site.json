@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T18:44:59.208Z",
+  "generated": "2026-12-09T11:39:48.862Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -851,12 +851,6 @@
   ],
   "news": [
     {
-      "title": "Jakarta, Hong Kong, Singapore Concert Behind | Ep.4 | NCT 127 5TH TOUR 'NEO CITY : THE REDLINE'",
-      "outlet": "YouTube",
-      "date": "2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFAwU25GalJybmVZSWFZS1FDOHdVZkJhLXJ3cldhUkxlZHcyMWJGVHV3ZUNsM0JSdjVGYzdJN1NJLTA?oc=5"
-    },
-    {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
       "date": "2026-12-08",
@@ -993,6 +987,12 @@
       "outlet": "Aju Press",
       "date": "2026-09-20",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TX21PZmZrQlV0Z1ktRWNQLU53MWRqWm5ObXl4eERqZGVRd1J6T3QycGNxSjRieHd3MEdWMk5Fa0FCaE9RZlJmM1MyWGk2eDl3Q2tkWXVBdGgwbVk?oc=5"
+    },
+    {
+      "title": "NCT 127’s JOHNNY Describes the One Korean Custom He Just Can’t Wrap His Head Around: ‘Not For Me’",
+      "outlet": "Billboard",
+      "date": "2026-09-18",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSzRYVkJySHZCRzdVZ2d4R2psWjRxbVVCd0dWcWdtYWRyX1hlZ19ZVlBEQm90eU9aZlZuMTNRWFF0XzNKNTE2RFl2Q0w5dmpOd1FFM0Q0Q2Zkc0NhMXNQc1VmWmlabWg2X25LQnh2QVljNVRJcHRsQmZ2X2RMN0pqQzZfcnBjX2lySy1OQTRGcm9neTIza2hzeUV4Rmhja3FMOGpKUURESU5jZnhk?oc=5"
     }
   ],
   "bio": {
@@ -1082,20 +1082,14 @@
     {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmRqejd2UmVxTHNvUVpuQUtVTWlCVWRGSmJ0TzdUTnZseVRqUi1wSVYxX1U0NTNFOWgtOHZPazZ6YVpiQkFTOHZTVzh5ZS1hX254ZXk1Y090dnhwMHhrWjRidDByRTdHSnpjR2xzOXhoRzlzcnczaVQ1akE4cEVtLTdn?oc=5"
+      "date": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2Y0Y3piSVQ2YXhUSVBXcW5OYjZ4RElpVUMxdXdIZWR0RmU5b2R2VHhCbm5aUnhVeEJSclE4WkRUWTdJZ2RhS0xEcjlkVTAxYWpnYlpsWlBOeEYtaEw4NUpLajRCdmhSSkhhblRfSHdGYUFDNUVxWXQ0SjRFNG9fMUEycHRSQQ?oc=5"
     },
     {
       "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
       "outlet": "Star Planet",
       "date": "2026-11-13",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
-    },
-    {
-      "title": "NCT 127 and NCT DREAM to Perform at 2027 Coachella",
-      "outlet": "조선일보",
-      "date": "2026-11-12",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVlweGxuT2pJbTRDSkJvMlhQZXJLVHlTT0VGZUVGSW91ZGFTRkpGOElqZHVGWXF3M0hOR3ZrNGx0NmxTQVlTR3N4Q1R3OHhuRGpnMlJ0Wk1jdTJBcks3MTlqRDVMV2VUb1g0WG4yaWZreUJqNFlPalp1ZFZaMmdXYl9GX0xoVVdrVlZ1OW5R?oc=5"
     },
     {
       "title": "NCT 127, NCT Dream to share Coachella stage",
@@ -1114,6 +1108,12 @@
       "outlet": "hellokpop",
       "date": "2026-10-21",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBRX0UyUlVLQklrVVpJQTU2akVwUEoxc2xyREN0R00tMXJHcGdpdFhBai1ibkJzLWRuMDdzUWZWRGdubnBXdC1kS3FSV080b05LeG1vNDAyUVBTb3Q5YU9IWWpTYTVJaXB3Ty1SaHJsbEdtQUVONUhvSEVGRHpUb3RmX2stcG4wVXVEVDUzWTJPaTBVRXRTWWFteXZDNVR0bmROTTR6WV9oQUlJWEQwZDUxVGQ?oc=5"
+    },
+    {
+      "title": "NCT 127 shares a warm message for their Filipino fans ahead of their Manila concert. The group is set to perform on December 12 at the SM Mall of Asia Arena for the \"NCT 127 5th Tour NEO CITY: MANILA - THE REDLINE.\" Link to full story in the comments section.",
+      "outlet": "Facebook",
+      "date": "2026-09-30",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckFZU0tEN0ZfLTFaT3p5aVdvTXA3eHY0WVExM2l5ZGozMnJaNHUxN1FGamFZY1BPcE12bFVGY2dvMHk2eWRGYkphWjhOdEFmS1g3dTlHX0pMNFdyUFFvVHdrQV9GMmxpNFAtQ0JJME5VblhwSl9nWEFjVGlETDRkX1JuTmx2RFJsakRpMzhpOWh0V0FVWFlNTUFxN1RzLVdyallack5ibjdrV3RWa0k2OWZrS2tybkFnXzN0clVLdlRLUlJyeW92MXZTVlJseE5VY0FQaDVqRQ?oc=5"
     }
   ],
   "timeline": [
