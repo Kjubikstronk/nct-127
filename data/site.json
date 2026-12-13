@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T09:44:27.130Z",
+  "generated": "2026-12-13T04:38:44.967Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,13 @@
   ],
   "videos": [
     {
+      "id": "jCOZP8y2e1E",
+      "title": "meow meow!! #TAEYONG #NCT #NCT127",
+      "date": "2026-12-13",
+      "url": "https://www.youtube.com/watch?v=jCOZP8y2e1E",
+      "thumb": "https://i3.ytimg.com/vi/jCOZP8y2e1E/hqdefault.jpg"
+    },
+    {
       "id": "frxMbDugDH0",
       "title": "응 그래 #HAECHAN #NCT #NCT127",
       "date": "2026-12-12",
@@ -840,16 +847,21 @@
       "date": "2026-11-07",
       "url": "https://www.youtube.com/watch?v=PU4TAPx2xso",
       "thumb": "https://i1.ytimg.com/vi/PU4TAPx2xso/hqdefault.jpg"
-    },
-    {
-      "id": "YtUeu3CacyY",
-      "title": "프라다 복숭아 당도최고🍑ᯓ★.ᐟ | SPUR PRADA Photoshoot Behind",
-      "date": "2026-11-06",
-      "url": "https://www.youtube.com/watch?v=YtUeu3CacyY",
-      "thumb": "https://i2.ytimg.com/vi/YtUeu3CacyY/hqdefault.jpg"
     }
   ],
   "news": [
+    {
+      "title": "NCT 127 lights up Manila with special fan signing event | GMA Entertainment",
+      "outlet": "GMA Network",
+      "date": "2026-12-13",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTmo2WEotYkJiM05rZFd1SGo1d0lCYjdCMlhCQ1JoWUNvS2dHWkpnWGt1dXluakZpYzRXLVBUel81OG5yb0k1aUFrOGl6ZXdhMzJzYTBnV3BRU0F4aWRGWlVFUmpyVU9SMjNSbGFwLXA5ajhpWDdRVTI5Tk9DUVBGS0FWSzd0UFg5WU1rOU9aeXpMTTFQWVR6aVlfVnZWelNkVG1udEJsdDJERG9LYUHSAbQBQVVfeXFMUFdZdktlSFFxWnFvQV9OcjV1cmZjVUhOZW5QSFBUeFFWVWVnQnAwY3FLcDBmY1RxR0hUSlI0LUVwWEgxejZtWWE5MlNrZEZTNU5rNGxRQWFqNmVvd25jSUxWMG54Z2xYd19aZ2NfV1l3RXFvVXZGdVVtWnR5cWZJeko3NTFERUlvSkVROWRmdkIzS2lEczVlbXpjTDI1enBWZGtXQWhpS2VaR09Jb1Z3ZUJ2Ylhj?oc=5"
+    },
+    {
+      "title": "NCT 127: 2 Baddies (Be Original Version) (Music Video 2022) - Photos",
+      "outlet": "IMDb",
+      "date": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1veWpoR0JYX0loLVg1ZkJHU3pvTDlONWlIZVUtOF91SGZ1cnZkMmZ6Mm5PMHRfc1F4U3BPeWVvNmpZNGNVZDJlVjRSRUdqUm9ZOUtLLTRrMUtUbGN0NlE?oc=5"
+    },
     {
       "title": "Weekend Agenda: NCT 127, Jose Mari Chan, Christmas shopping and more",
       "outlet": "ABS-CBN",
@@ -869,40 +881,10 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MWm1NUEltVXdFUk9XSzRmRmhzMmpsV3dTeVBGU1Zic3FVcFpPWXNLN1dzNHh3dnFvYXZ1RE50ZGFRR1VyNFNYM24tSDlLdjNLSG1QdWItbE1CZXV3ZFF6X1RaR19GWldlNElvdGVkWEZYZw?oc=5"
     },
     {
-      "title": "5 Reasons Why the NCT 127 Concert in Manila Is the Christmas Gift You Can Give Yourself",
-      "outlet": "When In Manila",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wYUVOYzhVYXRKMUdNX2hjd1QzbG5ZYl9OVEUwcTFWVnRoY200dDRiN0NMVHdSQjd2V0U5LVRoc0c0dUxIMkVZb3dkUnRIbmQ4VF9CVEdKUWlaOHREdzJyaXBLcWZyWU1MNkRsTVhSZUZXODZvQzJ3aDlvVFZsQQ?oc=5"
-    },
-    {
-      "title": "NCT 127 to Hold Fansign Event in Manila—Here’s What We Know So Far",
-      "outlet": "When In Manila",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8wMXBMTlZsLWpFbnB4MnZKNlhsSTRFSjJoLUlXYVRwQ0N0bld2ZDhJVURFejdrTWJNaEpRMVVCYXZjdkdQTnpaRXRESEZuanVYdmpYRm9SSUtmdy1LWE94dTFLMHRrVmxlUGc?oc=5"
-    },
-    {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
       "date": "2026-12-08",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQY2Y0Y3piSVQ2YXhUSVBXcW5OYjZ4RElpVUMxdXdIZWR0RmU5b2R2VHhCbm5aUnhVeEJSclE4WkRUWTdJZ2RhS0xEcjlkVTAxYWpnYlpsWlBOeEYtaEw4NUpLajRCdmhSSkhhblRfSHdGYUFDNUVxWXQ0SjRFNG9fMUEycHRSQQ?oc=5"
-    },
-    {
-      "title": "After NCT, Mark Lee Finds A New Direction With ‘Windmill’",
-      "outlet": "BusinessToday Malaysia",
-      "date": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVTBkeVA3Qkdsd2lFTWpUMzBfZGRmMWh0NF96Xzg5anUwOXE4VmNQUTRQYldOSkRDRXpJQTczdWtRTEs0cFNyN3l5MDFMdjVlYmlXQWMzdEYxS0NIcXhSQUNGMVNmTmFIbGtZWUtWTUhrY3ZISjRmVjFXTURwSE5ieE1vVkFNMENTXy1jTnE3dVlpbmJia0hMQnRVRWI5X1c0?oc=5"
-    },
-    {
-      "title": "How a single question changed Mark Lee's life and inspired his second album 'Windmill'",
-      "outlet": "Korea JoongAng Daily",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNY3d5X2E5aXM1TlV0Q3FuYWhqUlpKVUhkOE1feUVOYXBpb2tseEpPcGtyaWU4Q2Y1UUtzYlBpalFHUzRpZ3NXNy1lNVlsdVVOeHJDQ1hMbjMzaGlpZmNjbFR4R1VsMDNHU204NU00MTYybEZmQ0pqcXJxdkFfcWNTeEdTOE9mVmZXbjgwYTBScVJjZ1Y4S25lZzRxZDFTS0YwLUNRVmFqck41aDd0a05XaHZRU0lBVDV0NUpNR21iaXFtdWhHSjNMUnV4cU1vS0JESGhOUzFteks?oc=5"
-    },
-    {
-      "title": "After leaving NCT, Mark Lee returns to starting line with indie album 'Windmill'",
-      "outlet": "Yonhap News Agency",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1tQ1JiT1piMDhlM2F6YkJXZDUzQ1VBa0ZIakhQUGdZMjE5VHd6VHAzQTUxTVVDdDZJWHRkQmVGVktCeXRvOHVXTlZXNVJEQzVDX2o0R0ZiTnpvZw?oc=5"
     },
     {
       "title": "Ex-NCT member Mark Lee debuts as singer-songwriter",
@@ -911,64 +893,10 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQME1qNWpEUG1ER3dHbEtqNWtINU1xWUVCN1NZSFAtZ0dUYkEtRVVPVFN3TVpISXdGdnhBbDV4MFNCQzRVcmxsVmtNU0xsa25Hc2QyaFh6OV85dXpvN3ZBUGVmczNPa3c1WG56VVpJTDdFazVvbDJ5ZTRzWTFyeEJ5OE1uVG1Xb2NyZGdmal9WY0JHLWU5dG5sbXYxMGlheXg3YmNxNVRsd0FzbVJC0gGyAUFVX3lxTE1NSEx2SmpaaHpXSGhPc2plYnFxSFl1d0EzWDlSR2dRSVdOSWt1UXZOMnV1bTBIWGN1ZWZlM0U1amZGcU9LZFB4TllzS0pZZnp1d1E4MFlMSF9CckFIRlA3WUlKQ0NxN2lLNVpfa1JNV2oyUW92LU5ITklfXzJONDV2MVA1Z1J3OUpzNnllY094c0x1Ym1wUXFydC1zSkpwamhXME9DejMtRVI5SDBTR0E2Q1E?oc=5"
     },
     {
-      "title": "NCT 127 Lights Up Taipei with Epic Solo Concert on World Tour",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Qd2V6LXdXLUVsOElhR3BBOGJ1c2pkMnp1R1B2cDloN3dJWW0xemd6cWp5ZjNzNTBfSFhJV1hBQm1KRXR1TE5WeHF5SV81TjRqR3I4VUt0QVp5dHFv?oc=5"
-    },
-    {
-      "title": "Unlock Your Chance: Join NCT 127's Exclusive Fan Signing Event with MegaMGC Coffee!",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBJZmVTWWFwcEVYZTBycjdiZURlbkRDUWQ4d1VCaXBBV0t2TWNQZHNtZE1WNDh3YVZwcmNxRDNNdncxV19HRjQ2TUhwS1VHaWt1MFc1bFJ3?oc=5"
-    },
-    {
-      "title": "NCT 127 Celebrates 10 Years: What to Expect from Neo City - The Red Line Concert?",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5OUFRZTHNXbF9ZQ19MbHBENU1LTV91dkxNOFFhcExOUmxNemdPVzYzd0t0M05BMzByY3E0NWxkSlhWaDB6NzdZUnRYcGVMMEg0NEtoZjNn?oc=5"
-    },
-    {
-      "title": "2026's Hottest K-Pop Comebacks: Stray Kids, Big Bang, and NCT 127 Unleash New Music!",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZVmlHSGliYkVTQTI1Q1pJV2MzamxnV0d1RkdEYmFvLWRuR0NYcUFyRWdsVTFWb1ZRUlBGaE9mb0JMM0g3bk1ieklmaXBTbEVNN1E?oc=5"
-    },
-    {
-      "title": "NCT 127 Members Renew Contracts with SM Entertainment: What This Means for Their Future",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIZENhWlhsZHJoNU92alUtSzljQ1ZsQ3d6emdiM2ZfdWJ5bnN2U2dMSkNCcG15dVcyQzhSVFNlYTVGWkV6ZGJuQ2tVa1YzYmdpU0l5UWNn?oc=5"
-    },
-    {
-      "title": "NCT 127 Returns with Bold New Album BLINGY: What to Expect from Their 7th Release?",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByZ2JacEZoNE4zX0c3alZfa2wtV3pkZW9HY0hWNlZDV2ZCbEJGZUgzNXBlT2x4cWNYME5KTlRYVFloQldGSncwSGZmbm0xUHNaYWtQZVR3?oc=5"
-    },
-    {
-      "title": "From NCT 127 to IVE, MMA 2026 Previews Special Stages for Day Two",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1meHI1U1pOT0gybkFFT2Q1SlRxSHE3aUgzcXdSLXNRa0V6VzEwbVYtVldwLWEtSm53UFM0VlZJd0g0cjVKTHJka1g2UjNTVmcxSDcxRm1R?oc=5"
-    },
-    {
-      "title": "NCT 127's \"Piñata\" Track Video: What to Expect from Their Upcoming Album BLINGY? - English News1",
-      "outlet": "뉴스1",
-      "date": "2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBWSVBjLWFfMmpJMWktVzhtYzJKZ296VDE2ZEV3WjFPaExaeXVVMDRjdTJnZWg2RVh4WHRCWXdjSTFFb0dSbFc3RU14OV8xNlk2cWJKc05R?oc=5"
-    },
-    {
       "title": "[NOTICE] ‘NEO CITY : TAIPEI - THE REDLINE’ “NCTzen 127” Membership (GL) Pre-Sale Information",
       "outlet": "Weverse",
       "date": "2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0UmpGbFQtRENsZjVLZVVENHdhbk5pVVBKMW10Y0JFMkt3RDJRY1FMQ0lSYTZkckROY2hjRmRIaGF3MGxFSHpTVUpOQm9pQzA?oc=5"
-    },
-    {
-      "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
-      "outlet": "Star Planet",
-      "date": "2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
     },
     {
       "title": "AJP FAQ : Who double NCT 127 and NCT Dream ?",
@@ -993,6 +921,78 @@
       "outlet": "Korea JoongAng Daily",
       "date": "2026-11-12",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGtIZHVYb3I5WDF4NkstdWpiZ3R5QmJOWDZOU216bWIzRnNMTTJDR3dSUGR3VGtMT1B2ZEdUNXJ6RU1rLWFvVE5KNDBWZTZQbjYyZUx5cGhlb2k1M2RmMlNDeGFuVWpxTVE3b191aUhrZkVpM0Z5b3luQXBoSEhqeUdLZWJjakprZ25sekVEYUFmYUxWZG5nOFV2WjJzUGZnbVNGX1VUSzRwelE0bnVjWXpKR2hycml2aENaejlB?oc=5"
+    },
+    {
+      "title": "[NOTICE] 2027 NCT 127 SEASON’S GREETINGS SALES NOTICE",
+      "outlet": "Weverse",
+      "date": "2026-10-12",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpSWpTQzdIdXFfdHNCb052bXJaR3ZnMFFIaWVGdjlSSHY3Qlc0MnVzZlN4QWNLckRwUWlJZDkwbUMwQUpjS0RCMU5kRlZNVEE?oc=5"
+    },
+    {
+      "title": "NCT 127's Million-Selling Streak Ends With Blingy Release",
+      "outlet": "Digg",
+      "date": "2026-10-11",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5vVExjTk1KYkQ2WjJXR1dwRWJ3YXFWWXZyUUozR1hqX3B4NmpYcXVpeUNLVDBEMnhoVHk5Rzdxelg5aHM5RzQ0?oc=5"
+    },
+    {
+      "title": "Watch: NCT 127 Plays Truth Or Drink | Tipsy Kitchen",
+      "outlet": "BuzzFeed",
+      "date": "2026-10-09",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82TFpTV191OHFHaWNKMlBfSkxLTTc4OWRVSlVfeUlTOWtoMEFsV29JZTI0SFlvc1cxYmFPZGl5d0FhNDBGcktPWU1xOHF1LWVFeW9kS0V3?oc=5"
+    },
+    {
+      "title": "NCT 127 shares a warm message for their Filipino fans ahead of their Manila concert. The group is set to perform on December 12 at the SM Mall of Asia Arena for the \"NCT 127 5th Tour NEO CITY: MANILA - THE REDLINE.\" Link to full story in the comments section.",
+      "outlet": "Facebook",
+      "date": "2026-09-30",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPckFZU0tEN0ZfLTFaT3p5aVdvTXA3eHY0WVExM2l5ZGozMnJaNHUxN1FGamFZY1BPcE12bFVGY2dvMHk2eWRGYkphWjhOdEFmS1g3dTlHX0pMNFdyUFFvVHdrQV9GMmxpNFAtQ0JJME5VblhwSl9nWEFjVGlETDRkX1JuTmx2RFJsakRpMzhpOWh0V0FVWFlNTUFxN1RzLVdyallack5ibjdrV3RWa0k2OWZrS2tybkFnXzN0clVLdlRLUlJyeW92MXZTVlJseE5VY0FQaDVqRQ?oc=5"
+    },
+    {
+      "title": "NCT 127 Celebrates 10th Anniversary Year With Massive Sold-Out Seoul Opener",
+      "outlet": "Power 106",
+      "date": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWW5ZcEppX3dUel9MZGhCcXBSOWNMS1BmaGJkRGNSOHhXRkNrcWFiT3l1SXlVWk5Zd1V3RU0yTXpVSnNIME9TeW01YS12ZVFxejRDZUYzTHZfYU1HSjdvNFM2a29vTERaTEx5aUUyODNaWVVNNENRQ2cxVldvQUFqZjVQbV82cjlRbEpkYWRJczJ1RjRMSlE3b0xKdE92NmFzT2hJdGtxaHJ0YzhMbVFjeV9R?oc=5"
+    },
+    {
+      "title": "NCT 127’s Johnny on Korean Saunas: ‘I Don’t Want to See You Naked'",
+      "outlet": "Yahoo",
+      "date": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTDgtRmM2VllpbVZUdjFFc1VIS3BCY2FmZTFhQlRkcmJISTBxX1JxVmpWa2hwQWwxajJsWXVTVWFMSDh0UTlzNTF0VmhxNTFFdndjMURsY3NMMzRZdS1qNFVGTF9VTVI1ZEFPeWFpc3dkaXdrbDFBejFMc2xlLUpGdUFwai1YTHd5TmtmVFBPNjE1M3VKYkVSVk1n?oc=5"
+    },
+    {
+      "title": "NCT 127 proves its strength as five while awaiting full-group return",
+      "outlet": "The Korea Herald",
+      "date": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1XcnR4OENSNklLMTl1ZjhfZm9ZS3NtdmRjQ0M4ZnF4NUtrTWRoYXk1OUdNT1MxaUYzQnlDbFEwV1hBOFBTd09sc1NDNGZhbXdoXzhFaV9pSQ?oc=5"
+    },
+    {
+      "title": "NCT 127 Open 10th-Anniversary ‘Neo City: The Redline’ Tour With Sold-Out Seoul Run",
+      "outlet": "Billboard",
+      "date": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaEd2V0FNSEowOEtzeUx1RzVkQW9JZ0FpZTZmQTZQLXIzS09TMFYycGdDeTF5VkZqRVlLNmNNb1JCWVAxMm1PakFqTnhhdloyeFRuZ3MzenFYVDVZcDJQSzBXa1VxejNyaXZ2T3dBOEdmcDZrZDg3dFBka2hzbEpmaFJkYWJJN1BEcmY4VnIwWXQtOS1jWEZLam5ZNWhNOEFvakM5Tw?oc=5"
+    },
+    {
+      "title": "NCT 127's NEO Shatters Red Line",
+      "outlet": "조선일보",
+      "date": "2026-09-21",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdDJNdy1pbTN0QUJfcHl3aXo0RjhoYzh6ejRjNTBJMngzbHNQcUpDNzE2UU1uZmpvcnRkRm1XX2dxY2lERkM4MVpMWGE2anNsMUhmYzNNZGk4bFZMMUdNMkFQdW5jNy02Rm54Y0tsSHJGUzhOWkY3RFVGanpiMk5hMmUzeVluYWIzeXM1eExB?oc=5"
+    },
+    {
+      "title": "From cyborgs to rice cakes, NCT 127 still keeps it 'neo' after 10 years",
+      "outlet": "Korea JoongAng Daily",
+      "date": "2026-09-21",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRjQyM2s4Rnk3bzE0UXQ0YWtLOUVQQjF3bmtPSFJleUJCZjUwNDlIOHdnbDdHaF8wTGdXMlBDZmdGMzhJSWN6Tk9QNHhERDY0UTZ2ekxxYzdlSVRqaWtXT0FQNkxUZGNVd2Iya01IMVFkWUhoYVRuMGNkdzBHZS1QNmNkS19XOEtlcDQxZkRJeW1ZUUtwRF8wMHpJQVR2ckd0S1BSNUVTbm5sU0drbE51Ujl6SUt0OS1KN3AyWkZtTjUxTXVq?oc=5"
+    },
+    {
+      "title": "Military-Serving Doyoung, Jungwoo Surprise NCT 127's Final Concert",
+      "outlet": "조선일보",
+      "date": "2026-09-20",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNGZkOE5pTEo5WEtXb2NzTEVBZlowUl9kZkZ4aUFaeHlUNV91SjQ5MHNuT0ZBQnNDSE1GN24zYkMyQkoxNk5VTXNFSFYtbTlsMmdRLVNBa0IwSEk5VFZaamZDNmxHMzFmajFnbWdPX3VVbXNNSmozclQ4SENLZktlQVJXMUxVNWxBN2tZeDRB?oc=5"
+    },
+    {
+      "title": "A decade on, NCT 127 launches fifth world tour as five",
+      "outlet": "Aju Press",
+      "date": "2026-09-20",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TX21PZmZrQlV0Z1ktRWNQLU53MWRqWm5ObXl4eERqZGVRd1J6T3QycGNxSjRieHd3MEdWMk5Fa0FCaE9RZlJmM1MyWGk2eDl3Q2tkWXVBdGgwbVk?oc=5"
     }
   ],
   "bio": {
@@ -1086,12 +1086,6 @@
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk?oc=5"
     },
     {
-      "title": "5 Reasons Why the NCT 127 Concert in Manila Is the Christmas Gift You Can Give Yourself",
-      "outlet": "When In Manila",
-      "date": "2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wYUVOYzhVYXRKMUdNX2hjd1QzbG5ZYl9OVEUwcTFWVnRoY200dDRiN0NMVHdSQjd2V0U5LVRoc0c0dUxIMkVZb3dkUnRIbmQ4VF9CVEdKUWlaOHREdzJyaXBLcWZyWU1MNkRsTVhSZUZXODZvQzJ3aDlvVFZsQQ?oc=5"
-    },
-    {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
       "date": "2026-12-08",
@@ -1100,7 +1094,7 @@
     {
       "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
       "outlet": "Star Planet",
-      "date": "2026-11-15",
+      "date": "2026-11-13",
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
     },
     {
@@ -1114,6 +1108,12 @@
       "outlet": "https://kavenyou.com/",
       "date": "2026-11-11",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mQ0ZFZFpUZXdkS1R0Ymo4bTk2RXBsaHdNWnVXcHBja0d1ckhVRGtFYkZPYUZuOGczd1E4dFFMRFZGU0lvTWN4VC11dTNsWVp5RDNQVUVBOWRBYmZaaDlZ?oc=5"
+    },
+    {
+      "title": "[CONCERT RECAP] NCT 127 Bring the Noize Back to Singapore with ‘NEO CITY: THE REDLINE’",
+      "outlet": "hellokpop",
+      "date": "2026-10-21",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBRX0UyUlVLQklrVVpJQTU2akVwUEoxc2xyREN0R00tMXJHcGdpdFhBai1ibkJzLWRuMDdzUWZWRGdubnBXdC1kS3FSV080b05LeG1vNDAyUVBTb3Q5YU9IWWpTYTVJaXB3Ty1SaHJsbEdtQUVONUhvSEVGRHpUb3RmX2stcG4wVXVEVDUzWTJPaTBVRXRTWWFteXZDNVR0bmROTTR6WV9oQUlJWEQwZDUxVGQ?oc=5"
     }
   ],
   "timeline": [
