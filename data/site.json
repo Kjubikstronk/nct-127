@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19T12:29:09.664Z",
+  "generated": "2026-12-19T21:28:22.440Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,13 @@
   ],
   "videos": [
     {
+      "id": "RkI6R2bqDYM",
+      "title": "Cover｜DOYOUNG - メリクリ / Merry-Chri (메리크리) (보아 (BoA))",
+      "date": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=RkI6R2bqDYM",
+      "thumb": "https://i3.ytimg.com/vi/RkI6R2bqDYM/hqdefault.jpg"
+    },
+    {
       "id": "LdWK4isr_eE",
       "title": "r u ready for TY TRACK II – PA:JANG? #TAEYONG #태용 #TY_TRACK2 #TY_TRACK2_PAJANG #NCT #NCT127",
       "date": "2026-12-18",
@@ -840,13 +847,6 @@
       "date": "2026-11-15",
       "url": "https://www.youtube.com/watch?v=f1HKMxa4_wY",
       "thumb": "https://i3.ytimg.com/vi/f1HKMxa4_wY/hqdefault.jpg"
-    },
-    {
-      "id": "8DtPZsqa2HI",
-      "title": ".223 #YUTA #JAEHYUN #NCT127",
-      "date": "2026-11-15",
-      "url": "https://www.youtube.com/watch?v=8DtPZsqa2HI",
-      "thumb": "https://i1.ytimg.com/vi/8DtPZsqa2HI/hqdefault.jpg"
     }
   ],
   "news": [
