@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T00:46:57.917Z",
+  "generated": "2026-12-22T14:19:06.885Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,13 @@
   ],
   "videos": [
     {
+      "id": "hEdvEOqPU3I",
+      "title": "Saitama Concert Behind | Ep.5 | NCT 127 5TH TOUR 'NEO CITY : THE REDLINE'",
+      "date": "2026-12-22",
+      "url": "https://www.youtube.com/watch?v=hEdvEOqPU3I",
+      "thumb": "https://i1.ytimg.com/vi/hEdvEOqPU3I/hqdefault.jpg"
+    },
+    {
       "id": "RkI6R2bqDYM",
       "title": "Cover｜DOYOUNG - メリクリ / Merry-Chri (메리크리) (보아 (BoA))",
       "date": "2026-12-19",
@@ -840,27 +847,26 @@
       "date": "2026-11-18",
       "url": "https://www.youtube.com/watch?v=UDHoSsvmceU",
       "thumb": "https://i2.ytimg.com/vi/UDHoSsvmceU/hqdefault.jpg"
-    },
-    {
-      "id": "f1HKMxa4_wY",
-      "title": "bicep heart #JOHNNY #TAEYONG #HAECHAN #NCT127",
-      "date": "2026-11-15",
-      "url": "https://www.youtube.com/watch?v=f1HKMxa4_wY",
-      "thumb": "https://i3.ytimg.com/vi/f1HKMxa4_wY/hqdefault.jpg"
     }
   ],
   "news": [
     {
-      "title": "Multimedia de MiiWAN de Weverse - [GIFT_",
-      "outlet": "Weverse",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10TnlwU3prUklvbEp1eWczZHZrSEplc3JSdXppZ19nQjRjV19zRmNuckVwak5Xenl5b2MyTUVROG9pcjE4ZFZXSnhudkZRd0QwNlhWSng3di0yVW8wN1E?oc=5"
+      "title": "NCT 127 and NCT Dream Mark 10 Years With 2027 Global Push",
+      "outlet": "스포츠조선",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVTFCN2xVeENvdTV0QmNaX2thQXFSWVRlNlJuREdiQ0pGUHFBUXJ5ZTQtMGh2Q0plRnQ0TENpVDd6akNnbjJZdThZTUdJTmlDemlYb3RDZTN4aHNJVVpXbVhkcHFSQVd1SnNYdFk1cVZmSlZJUklQNTdqTnlPYjJlRzBmMA?oc=5"
     },
     {
-      "title": "Weverse MiiWAN Media - [GIFT_FILE_i] Be",
-      "outlet": "Weverse",
+      "title": "NCT 127, NCT DREAM set sights on next decade with Coachella debut",
+      "outlet": "The Korea Times",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnBlT0FjbmZJdnZiOV9YNVFjUUd1Q0Y2d2UxWElRVE10RXBVcTZLTFJBbnMyOUw0WDd4ZmViXzN0MTZLNm1ISVZNdmV5bWdPUU04TlAwLV9JSnFFTW9LcDhfV0NpbFZfQVJIYjNPQXFDOUp1NmNlM2tEOEtEX0hybTRhNHdLLWstNEtadUo5dWd3d2xReUgtNUd5T0ctM3lDMzZxN0FhOFlUaXluVXhIQXhMaE1jVlYtNlYwTnh0TdIBxAFBVV95cUxPOWZvVnpIeFFMRlBWenNDT3luY3lZWFBSZnpISGNKV0NGYlZwSkM5NTBqU3p0aUZXd1FER3NfMS1DRXJXc0R6bjFFZjhoUDhnUWtCRjFYRlJ1TUJiYVd5aWFDOU1XUWFEZ21BbGhmNy1HMS1VTTk5elA0U2p1d3NKVE9UYy0yRUluamVZMGRZNDNUWEk0NGhIY3NwS2pDM0kzbVFZbG1CYTBhQWYtbEJoYU9jSFowMkJMN0NUYnp2U1A4bmR5?oc=5"
+    },
+    {
+      "title": "NCT 127: The Lost Boys (2023)",
+      "outlet": "IMDb",
       "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HMDdBT0RVT3hnOEdtbzBhTUNmckZ3WU1taHVkM2xSYWdFVWo5V09KODVEVkw1aHd1UFR2TFU4eWZoUkZaWlk2VnNRM3RSM29fQm95d2Rn?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcDM2djEyc3pQbkdyNVdidEVlSXBTcjhiaW5CTEh2M0VXMGFlb25ReTJ0SW5ESGxqeW5zbzRXTExHdVlyZmxWWHdjTmg1a3ROQnVfak56VnFPeWhTUjZyWHRpYmtYWGFtbzIwZndyNVFKUQ?oc=5"
     },
     {
       "title": "Embracing Evolution: Mark Lee’s Next Chapter",
@@ -875,22 +881,22 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhaEhOU0Jhb3ZMdlNMbzhtTlJfbEdrWUNtUjhTVnEteXJfSkxjRU5yaDhpQWwySEFQZy1uSzQ3RWhzUUJzb1ZpSUtCOWhkMWkwQnBiUEtRMA?oc=5"
     },
     {
-      "title": "NCT 127: The Lost Boys (2023)",
+      "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
       "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcDM2djEyc3pQbkdyNVdidEVlSXBTcjhiaW5CTEh2M0VXMGFlb25ReTJ0SW5ESGxqeW5zbzRXTExHdVlyZmxWWHdjTmg1a3ROQnVfak56VnFPeWhTUjZyWHRpYmtYWGFtbzIwZndyNVFKUQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQS12OW9kMVZjcEl2c25Eb19WbGU3dzQyUkpzY2R4QnUxUWZqS0xnNEs1c2pYWXEtTU0xYjBwN3ZqZXgtWUg2eDl3dG1paHF1TERTMUZlcmlsNUNJUGljUHBPS3BxdS11cnFmOXNjS3BmT1RxMmRnM3JIY3NtUUUxQURTS0hCQQ?oc=5"
+    },
+    {
+      "title": "Watch: NCT127 Styling | 'Slay or Nay'",
+      "outlet": "BuzzFeed",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlcWh3SVU2M1hpS1IxV3pESHJkWDl4SHZ2X1VwcGxBY0ZPaV8yVm1ZdGp5YURwZndhM2w3UlhpTV9mODR5aThMdExfelRSNE02WVZTbHp3?oc=5"
     },
     {
       "title": "Watch: NCT127 Styling | Trailer",
       "outlet": "BuzzFeed",
       "date": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5uajVaZ3lLMkxLdWs0QTc4NWNtZXluWDBWRVhxa1hsWkEyWXY0WUI3SnZyR0NJdk01RGdSZVhjcGNFOF91alA0SWk0Tlh5ei15aWlkeEV3?oc=5"
-    },
-    {
-      "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
-      "outlet": "IMDb",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUFSMHRpOVM3cG9BSWxYTWVianRDZ1ptR1ZNRC00STBVMGJlSERyNU1MRDRoNExGLWlVQ2RGMXF2aUd2ZlpTZEdqQWpyQ2dlWnVUQlpzUGJfdU9wX0xRNERUR1RoVmRxaENWMmpXZFZyTTd6NEYzdk1ZLWJhN3Y1SjN3dnpLdw?oc=5"
     },
     {
       "title": "NCT 127: 2 Baddies (Be Original Version) (2022)",
@@ -905,12 +911,6 @@
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU84Qjk3c0lZMXY3alRrQ0ZBZ0NlWVJHMFU2NzJCNEVhd3FfR0VjcEQzT2tWYVpDdTFjNXNhSHhFZlNLWC0tdjZTRmpFTEwyUnFqcGtjSTFTS01KMUJ4YWt6RWxJaGRDSEhqc3pRUlRVUk9wSGhuajhUM2s1ell0bWlBU1pkaV9DejhSYTloNmxwM2U2Vmd2MW8xN3ZXVE1SdmRWeFpHNzFZaXhNc0JwWW9VTmNSVW_SAbwBQVVfeXFMTlRVZUlOaTE3NzB3aURVc2xKRlJOYXVzVlJmeF9JbVpDTjZrR2pOV0tRVGZfcWdVZjlGOHlta3FLVm9HdU1mUllMZEE3b2NMWnFxamp1d1JrT010SVBxZXBpaDVEWWZrNnM4THJ1M09GVnFyZWRrRmlrUmg1dDdDX0ZNdWtseURjZ3VMN0tWWWEzRFVoSTlQcVBQU0pGaGJ3SG4wNVBJWDBzQ0FRVXQxRWk5UU5pVW93N3FpSVA?oc=5"
     },
     {
-      "title": "NCT 127 brings ‘THE REDLINE’ to Manila, eyes complete group return",
-      "outlet": "TV5 Kapatid Network",
-      "date": "2026-12-16",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbHAwQmw4b3VwNThNSTdSanBKbkZYQU5aQTJ4WVVrX3k2NnZ2V0J3NmpXN2hqQUI1aXhER3ZxMVk0aXpzNDVuQ3dDSklnWFRMV05Ra0QxSGZubk81bXRxbXZvLVB4eTJTV0FxTWdHYjR4ZjhTWmM5QXdwSE1Db3JHUlpWS1dRQWZLd3ZxdlhWRFJLQmV5eHRfQjBna0FVdzQ1SmhJ?oc=5"
-    },
-    {
       "title": "NCT 127 Praises Filipino NCTzens at “Redline” Concert in Manila",
       "outlet": "When In Manila",
       "date": "2026-12-16",
@@ -919,7 +919,7 @@
     {
       "title": "NCT 127 reunites with Manila fans for ‘Neo City - The Redline’ tour",
       "outlet": "ABS-CBN",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3FpWkk0S2dZWG96TWhfUUZrTlNicmVXb3NDdlQzRkxucTRBX05IcWFsX2Y2X0N5X0pYd05NZ3pNN3NFblhyMGdOTTA1bE9ISjdTY25QWHhLbzdjdTZiQWNUckdFeVVvWkgxWjlaSWZFTXQzUFd0NVN2UDNjVlJpQUpzaWk5UXV0Q0E2N2NXUFpZLUV2XzhmNl82NkpXS2liNnZVZHA2bjZheXhTRWR4UzJhRTNWNENieE9rN2FHOHU0TEVWRERabkRrbTE?oc=5"
     },
     {
@@ -959,12 +959,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9mVUxjV1NLNkVzLU5POUF6aVpNVEtEU05iQXlzWElJZ2t4NmdFaWsxMEh3WkcyQkdUMXlVUEV6dEIzM0VzVE5La3ZxNFAxLTVpOUZzQ3dFRTBQWWYtQUFZWU82TUVzaE54X01SV2gwWERla0tXTGc?oc=5"
     },
     {
-      "title": "Ex-NCT member Mark Lee debuts as singer-songwriter",
-      "outlet": "The Korea Times",
-      "date": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQME1qNWpEUG1ER3dHbEtqNWtINU1xWUVCN1NZSFAtZ0dUYkEtRVVPVFN3TVpISXdGdnhBbDV4MFNCQzRVcmxsVmtNU0xsa25Hc2QyaFh6OV85dXpvN3ZBUGVmczNPa3c1WG56VVpJTDdFazVvbDJ5ZTRzWTFyeEJ5OE1uVG1Xb2NyZGdmal9WY0JHLWU5dG5sbXYxMGlheXg3YmNxNVRsd0FzbVJC0gGyAUFVX3lxTE1NSEx2SmpaaHpXSGhPc2plYnFxSFl1d0EzWDlSR2dRSVdOSWt1UXZOMnV1bTBIWGN1ZWZlM0U1amZGcU9LZFB4TllzS0pZZnp1d1E4MFlMSF9CckFIRlA3WUlKQ0NxN2lLNVpfa1JNV2oyUW92LU5ITklfXzJONDV2MVA1Z1J3OUpzNnllY094c0x1Ym1wUXFydC1zSkpwamhXME9DejMtRVI5SDBTR0E2Q1E?oc=5"
-    },
-    {
       "title": "[NOTICE] ‘NEO CITY : TAIPEI - THE REDLINE’ “NCTzen 127” Membership (GL) Pre-Sale Information",
       "outlet": "Weverse",
       "date": "2026-11-16",
@@ -993,6 +987,12 @@
       "outlet": "Korea JoongAng Daily",
       "date": "2026-11-12",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGtIZHVYb3I5WDF4NkstdWpiZ3R5QmJOWDZOU216bWIzRnNMTTJDR3dSUGR3VGtMT1B2ZEdUNXJ6RU1rLWFvVE5KNDBWZTZQbjYyZUx5cGhlb2k1M2RmMlNDeGFuVWpxTVE3b191aUhrZkVpM0Z5b3luQXBoSEhqeUdLZWJjakprZ25sekVEYUFmYUxWZG5nOFV2WjJzUGZnbVNGX1VUSzRwelE0bnVjWXpKR2hycml2aENaejlB?oc=5"
+    },
+    {
+      "title": "[CONCERT RECAP] NCT 127 Bring the Noize Back to Singapore with ‘NEO CITY: THE REDLINE’",
+      "outlet": "hellokpop",
+      "date": "2026-10-21",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBRX0UyUlVLQklrVVpJQTU2akVwUEoxc2xyREN0R00tMXJHcGdpdFhBai1ibkJzLWRuMDdzUWZWRGdubnBXdC1kS3FSV080b05LeG1vNDAyUVBTb3Q5YU9IWWpTYTVJaXB3Ty1SaHJsbEdtQUVONUhvSEVGRHpUb3RmX2stcG4wVXVEVDUzWTJPaTBVRXRTWWFteXZDNVR0bmROTTR6WV9oQUlJWEQwZDUxVGQ?oc=5"
     }
   ],
   "bio": {
@@ -1082,14 +1082,8 @@
     {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' in Cinemas (2026)",
       "outlet": "IMDb",
-      "date": "2026-12-19",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUFSMHRpOVM3cG9BSWxYTWVianRDZ1ptR1ZNRC00STBVMGJlSERyNU1MRDRoNExGLWlVQ2RGMXF2aUd2ZlpTZEdqQWpyQ2dlWnVUQlpzUGJfdU9wX0xRNERUR1RoVmRxaENWMmpXZFZyTTd6NEYzdk1ZLWJhN3Y1SjN3dnpLdw?oc=5"
-    },
-    {
-      "title": "NCT’S TAEYONG ANNOUNCES TY TRACK Ⅱ – PA:JANG 2027 SOLO TOUR AND NEW ALBUM!",
-      "outlet": "Verge Magazine",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2tEOXVxa3JyV29zbnBZTFliVGZBYXhHRkpuX2pJVU11M3NvcjB4ckxZSlRISVlpWmN0VHBsNEljMG1uR3hKd1o5X0JRQ2ZpYTJORWE1VFBmeW1kSXpsSkFnakhWUUZtRDNvV0RvakFDUzA0R2ZvYTNhRENlc1FqV0JDX3paTGt2ZEJrMUZQYnhjTnJKcVJOZWNReUxvXzlLZTFCWEo1SlowQQ?oc=5"
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQS12OW9kMVZjcEl2c25Eb19WbGU3dzQyUkpzY2R4QnUxUWZqS0xnNEs1c2pYWXEtTU0xYjBwN3ZqZXgtWUg2eDl3dG1paHF1TERTMUZlcmlsNUNJUGljUHBPS3BxdS11cnFmOXNjS3BmT1RxMmRnM3JIY3NtUUUxQURTS0hCQQ?oc=5"
     },
     {
       "title": "NCT 127 5th Tour 'Neo City: Seoul - The Redline' box office collection live",
@@ -1100,7 +1094,7 @@
     {
       "title": "NCT 127 reunites with Manila fans for ‘Neo City - The Redline’ tour",
       "outlet": "ABS-CBN",
-      "date": "2026-12-15",
+      "date": "2026-12-16",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3FpWkk0S2dZWG96TWhfUUZrTlNicmVXb3NDdlQzRkxucTRBX05IcWFsX2Y2X0N5X0pYd05NZ3pNN3NFblhyMGdOTTA1bE9ISjdTY25QWHhLbzdjdTZiQWNUckdFeVVvWkgxWjlaSWZFTXQzUFd0NVN2UDNjVlJpQUpzaWk5UXV0Q0E2N2NXUFpZLUV2XzhmNl82NkpXS2liNnZVZHA2bjZheXhTRWR4UzJhRTNWNENieE9rN2FHOHU0TEVWRERabkRrbTE?oc=5"
     },
     {
@@ -1114,6 +1108,12 @@
       "outlet": "GMA Network",
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk?oc=5"
+    },
+    {
+      "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
+      "outlet": "Star Planet",
+      "date": "2026-11-13",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
     }
   ],
   "timeline": [
