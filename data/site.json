@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T06:14:01.134Z",
+  "generated": "2026-12-23T14:02:31.566Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,13 @@
   ],
   "videos": [
     {
+      "id": "SuuwVfUtYtY",
+      "title": "PA:JANG letzgooooooo #TAEYONG #태용 #TY_TRACK2 #TY_TRACK2_PAJANG #NCT #NCT127 #NCT_10TH_ANNIVERSARY",
+      "date": "2026-12-23",
+      "url": "https://www.youtube.com/watch?v=SuuwVfUtYtY",
+      "thumb": "https://i4.ytimg.com/vi/SuuwVfUtYtY/hqdefault.jpg"
+    },
+    {
       "id": "hEdvEOqPU3I",
       "title": "Saitama Concert Behind | Ep.5 | NCT 127 5TH TOUR 'NEO CITY : THE REDLINE'",
       "date": "2026-12-22",
@@ -840,13 +847,6 @@
       "date": "2026-11-19",
       "url": "https://www.youtube.com/watch?v=U3bJVWGAV8Q",
       "thumb": "https://i2.ytimg.com/vi/U3bJVWGAV8Q/hqdefault.jpg"
-    },
-    {
-      "id": "UDHoSsvmceU",
-      "title": "태용’s 딱밤💥맞고 싶으신 분🙋‍♂️? | TAEYONG ‘Wacka Wak’ Behind",
-      "date": "2026-11-18",
-      "url": "https://www.youtube.com/watch?v=UDHoSsvmceU",
-      "thumb": "https://i2.ytimg.com/vi/UDHoSsvmceU/hqdefault.jpg"
     }
   ],
   "news": [
@@ -885,12 +885,6 @@
       "outlet": "IMDb",
       "date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcDM2djEyc3pQbkdyNVdidEVlSXBTcjhiaW5CTEh2M0VXMGFlb25ReTJ0SW5ESGxqeW5zbzRXTExHdVlyZmxWWHdjTmg1a3ROQnVfak56VnFPeWhTUjZyWHRpYmtYWGFtbzIwZndyNVFKUQ?oc=5"
-    },
-    {
-      "title": "Embracing Evolution: Mark Lee’s Next Chapter",
-      "outlet": "Clash Magazine",
-      "date": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnBzS1VaVFJTMzFNRnB5Mm4zc1g5eFlXMF9rT01XdlU3RXdNaC1meEhwYXFvQm1PenpkY0NHQ1l3dWNmRWs2SHNocTR0eEw5QUl5c0FwbjVVSkhCZFJWRzA5b2FMbzAwRjZCbXg4VnVWOXNpZ1lIRGd2YjNMZ2wtRUQ1eENaZw?oc=5"
     },
     {
       "title": "[알림] NCT 127 The 7th Album [BLINGY] POP-UP OFFICIAL MERCHANDISE SALES DETAILS",
@@ -993,6 +987,12 @@
       "outlet": "조선일보",
       "date": "2026-11-12",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVVlweGxuT2pJbTRDSkJvMlhQZXJLVHlTT0VGZUVGSW91ZGFTRkpGOElqZHVGWXF3M0hOR3ZrNGx0NmxTQVlTR3N4Q1R3OHhuRGpnMlJ0Wk1jdTJBcks3MTlqRDVMV2VUb1g0WG4yaWZreUJqNFlPalp1ZFZaMmdXYl9GX0xoVVdrVlZ1OW5R?oc=5"
+    },
+    {
+      "title": "NCT 127 and NCT Dream are the 'NCT' that will play Coachella 2027",
+      "outlet": "Korea JoongAng Daily",
+      "date": "2026-11-12",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGtIZHVYb3I5WDF4NkstdWpiZ3R5QmJOWDZOU216bWIzRnNMTTJDR3dSUGR3VGtMT1B2ZEdUNXJ6RU1rLWFvVE5KNDBWZTZQbjYyZUx5cGhlb2k1M2RmMlNDeGFuVWpxTVE3b191aUhrZkVpM0Z5b3luQXBoSEhqeUdLZWJjakprZ25sekVEYUFmYUxWZG5nOFV2WjJzUGZnbVNGX1VUSzRwelE0bnVjWXpKR2hycml2aENaejlB?oc=5"
     }
   ],
   "bio": {
