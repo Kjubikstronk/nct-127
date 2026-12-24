@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T06:21:43.398Z",
+  "generated": "2026-12-24T18:55:02.276Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,20 @@
   ],
   "videos": [
     {
+      "id": "_jR_UOH9I-k",
+      "title": "🎄⋆꙳•I’ma ❅ blingy 🦌 blingy * blingy.₊⋆ #HAECHAN #NCT #NCT127",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=_jR_UOH9I-k",
+      "thumb": "https://i4.ytimg.com/vi/_jR_UOH9I-k/hqdefault.jpg"
+    },
+    {
+      "id": "eG0WIaivzqM",
+      "title": "Do you ❤︎ us? #NCT127",
+      "date": "2026-12-24",
+      "url": "https://www.youtube.com/watch?v=eG0WIaivzqM",
+      "thumb": "https://i2.ytimg.com/vi/eG0WIaivzqM/hqdefault.jpg"
+    },
+    {
       "id": "SuuwVfUtYtY",
       "title": "PA:JANG letzgooooooo #TAEYONG #태용 #TY_TRACK2 #TY_TRACK2_PAJANG #NCT #NCT127 #NCT_10TH_ANNIVERSARY",
       "date": "2026-12-23",
@@ -833,28 +847,44 @@
       "date": "2026-11-24",
       "url": "https://www.youtube.com/watch?v=7IFyWyJj4Wg",
       "thumb": "https://i4.ytimg.com/vi/7IFyWyJj4Wg/hqdefault.jpg"
-    },
-    {
-      "id": "wNnOmQULXV8",
-      "title": "₊‧˳⁺ ꒰ঌ 𝒜𝓁𝓁 𝐵𝓁𝒶𝒸𝓀 & 𝑅𝑒𝒹 비니의 조화 ｡ᵔ◡ᵔ｡🧶 JAEHYUN in Milan | Prada SS’27 Women’s show",
-      "date": "2026-11-23",
-      "url": "https://www.youtube.com/watch?v=wNnOmQULXV8",
-      "thumb": "https://i4.ytimg.com/vi/wNnOmQULXV8/hqdefault.jpg"
-    },
-    {
-      "id": "U3bJVWGAV8Q",
-      "title": "DOYOUNG 도영 '쉼표 (Rest)' @2025 DOYOUNG ENCORE CONCERT [ Yours ]",
-      "date": "2026-11-19",
-      "url": "https://www.youtube.com/watch?v=U3bJVWGAV8Q",
-      "thumb": "https://i2.ytimg.com/vi/U3bJVWGAV8Q/hqdefault.jpg"
     }
   ],
   "news": [
+    {
+      "title": "NCT 127 Poses on Red Carpet at SBS 2026 Gayo Daejeon in Goyang [Star Photo]",
+      "outlet": "스타뉴스",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95aVg0b05hLVY1UDBGU2xmWTNoZzRTdkJwZ0VKd3VEZUU1enYyZzZSNXZEVXg4dUVTQ3pyM2FfRmNaQ29xR0VQU0dJNDVJTV9vT2pEVjJMczR3TUotRFNqc1JZczRhbk9TRWZnUjJkelRzOTVPRWxkag?oc=5"
+    },
     {
       "title": "[Photo] NCT 127 Celebrates Christmas in Black at SBS Gayo Daejeon",
       "outlet": "매일경제",
       "date": "2026-12-24",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00Qk9XX2I5YV9hZWxVdXBNcC1lTy1pNHRBZHFRZnRFc0ZyNjdCVEZiY3VCY3NFUXZKS0RxYzhkcG40LVBrb2FJWVUwTVV5M05w?oc=5"
+    },
+    {
+      "title": "[Photo] NCT 127’s Hae-chan and Tae-yong cheer, “Yahoo!”",
+      "outlet": "Chosunbiz",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQzhIT1VSZDJjbWRKc0FkenpiYUxSN1NacHhJTDRqRkdZNjB3NGZpcEJKZmtwZ3dubTBCa3pFZ2NPODFUb2p0dUdLcG1VNHZoMW9tcl9MUVZpTHM1Q2x2X1R6VDhrcm9JZnF2cm53RVVaQ0xBLWQ5REtXOGlfb1ZxNjY1NNIBlwFBVV95cUxOYlV1SGNyX3FWWWxMZDlaak9kMHNoeWdtbXVGM2lYcnhsUjU4VHZrd09KaDA0RzlVUVA5QUxWbVdJNXh2NVFOdzY4NEJXZmcwc2labkpJQWFhS2dOb1Jnb0JrbmdJUFEyU0ktMVVyRDlfdHNuazVtaFJ1Q2tfS3pYekZDQVlRRTQ2QlI2SWtBeVJyNGI1Sll3?oc=5"
+    },
+    {
+      "title": "NCT 127 Shows Off Irresistible Charm at '2026 SBS Gayo Daejeon 30th' Red Carpet",
+      "outlet": "news.sbs.co.kr",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84NllDSDJQMTlIbzRyMUxvWWRYTi1TWTZLVXUxbUc2eTk1QXIyR3pNY0lQWHR1WGN0Mllpd3JaNmUxdDFGSlNraTdrc3VjV295c2ZXRWttbTlzVGNWUE51SVIzTG5Jd3NZVnc?oc=5"
+    },
+    {
+      "title": "Watch: NCT127 Styling | Harry Styles",
+      "outlet": "BuzzFeed",
+      "date": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1OTC1iVU8xU0lCaWhnQ0lIQ1gtQXBmR2tvRHZZcXd6RnFPME5zNlNlMkd4c3UtMUQwdnVZZ0xEX1NjaFJ3ZDZVTjlzVU8xRXFlMGtCOTNB?oc=5"
+    },
+    {
+      "title": "Watch: NCT127 Styling | Cowboy Yuta",
+      "outlet": "BuzzFeed",
+      "date": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iY0R2MzlrOXFKc1dpT1NDYVZiMFJjbjVpY3pwdnBwOEE1cWZNWXlCLVZNMUhJNHFNVjBCUW15OWVxeTVZRWdRaUdwb3dPQlVnT1RQRWdB?oc=5"
     },
     {
       "title": "NCT 127 and NCT Dream Mark 10 Years With 2027 Global Push",
@@ -887,16 +917,16 @@
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQS12OW9kMVZjcEl2c25Eb19WbGU3dzQyUkpzY2R4QnUxUWZqS0xnNEs1c2pYWXEtTU0xYjBwN3ZqZXgtWUg2eDl3dG1paHF1TERTMUZlcmlsNUNJUGljUHBPS3BxdS11cnFmOXNjS3BmT1RxMmRnM3JIY3NtUUUxQURTS0hCQQ?oc=5"
     },
     {
+      "title": "Watch: NCT127 Styling | 'Slay or Nay'",
+      "outlet": "BuzzFeed",
+      "date": "2026-12-20",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBlcWh3SVU2M1hpS1IxV3pESHJkWDl4SHZ2X1VwcGxBY0ZPaV8yVm1ZdGp5YURwZndhM2w3UlhpTV9mODR5aThMdExfelRSNE02WVZTbHp3?oc=5"
+    },
+    {
       "title": "NCT 127 brings ‘THE REDLINE’ heat to Manila, seals comeback with promise of OT7 reunion",
       "outlet": "Inquirer.net",
       "date": "2026-12-17",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU84Qjk3c0lZMXY3alRrQ0ZBZ0NlWVJHMFU2NzJCNEVhd3FfR0VjcEQzT2tWYVpDdTFjNXNhSHhFZlNLWC0tdjZTRmpFTEwyUnFqcGtjSTFTS01KMUJ4YWt6RWxJaGRDSEhqc3pRUlRVUk9wSGhuajhUM2s1ell0bWlBU1pkaV9DejhSYTloNmxwM2U2Vmd2MW8xN3ZXVE1SdmRWeFpHNzFZaXhNc0JwWW9VTmNSVW_SAbwBQVVfeXFMTlRVZUlOaTE3NzB3aURVc2xKRlJOYXVzVlJmeF9JbVpDTjZrR2pOV0tRVGZfcWdVZjlGOHlta3FLVm9HdU1mUllMZEE3b2NMWnFxamp1d1JrT010SVBxZXBpaDVEWWZrNnM4THJ1M09GVnFyZWRrRmlrUmg1dDdDX0ZNdWtseURjZ3VMN0tWWWEzRFVoSTlQcVBQU0pGaGJ3SG4wNVBJWDBzQ0FRVXQxRWk5UU5pVW93N3FpSVA?oc=5"
-    },
-    {
-      "title": "NCT 127: 2 Baddies (Be Original Version) (2022)",
-      "outlet": "IMDb",
-      "date": "2026-12-17",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPLXNUbUNUcDdSMlV6VmFGbEJZdjFBbEFrZTNHWG5qZWhnLWE1X1RTaXpPN2pydklpREQwd1lael9JOXJQd25oRlBzM3VrR1NFelVEY2lOR0s0eVphQ29NODgzZHZUSmV5VXBSNDZHZGxCdTlFM1pwcUh4ajJHYUt6SVN0UFBQbU53Tmc?oc=5"
     },
     {
       "title": "NCT 127 Praises Filipino NCTzens at “Redline” Concert in Manila",
@@ -909,12 +939,6 @@
       "outlet": "ABS-CBN",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3FpWkk0S2dZWG96TWhfUUZrTlNicmVXb3NDdlQzRkxucTRBX05IcWFsX2Y2X0N5X0pYd05NZ3pNN3NFblhyMGdOTTA1bE9ISjdTY25QWHhLbzdjdTZiQWNUckdFeVVvWkgxWjlaSWZFTXQzUFd0NVN2UDNjVlJpQUpzaWk5UXV0Q0E2N2NXUFpZLUV2XzhmNl82NkpXS2liNnZVZHA2bjZheXhTRWR4UzJhRTNWNENieE9rN2FHOHU0TEVWRERabkRrbTE?oc=5"
-    },
-    {
-      "title": "After two years, NCT 127 reunited with Filipino fans for their \"Neo City – The Redline\" tour, delivering a nearly three-hour show packed with hit songs and high-energy performances. Full story in the comments section.",
-      "outlet": "Facebook",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMF9RZkd0V2tyaUtPUEVvTndzSnpON19UZGNGTzRsa1gxZTVwSGNSOGZialZJVkY3QlNjWkc2RUNCRTVEQWZYb01jNnJfVnZqX01zcVFlT1piaEY4MVg2S0IxQlVYWGV1czYxMjBuR0ZBMWstbkRsN1MyemdqaHpXbU0tTHNTY1BBblVDbHNPSlh5cVg2RWo2UkdyZ1FhWm5YZmQzSlMwNFlpcFQ4dEY3ZGk1ZlNMTTZsalBVOFU5RU9laVpyT005ckl0Vm1TV0FVYk9rOHRYYw?oc=5"
     },
     {
       "title": "NCT 127: 2 Baddies (Be Original Version) (Music Video 2022) - Photos",
@@ -969,30 +993,6 @@
       "outlet": "Korea JoongAng Daily",
       "date": "2026-11-12",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGtIZHVYb3I5WDF4NkstdWpiZ3R5QmJOWDZOU216bWIzRnNMTTJDR3dSUGR3VGtMT1B2ZEdUNXJ6RU1rLWFvVE5KNDBWZTZQbjYyZUx5cGhlb2k1M2RmMlNDeGFuVWpxTVE3b191aUhrZkVpM0Z5b3luQXBoSEhqeUdLZWJjakprZ25sekVEYUFmYUxWZG5nOFV2WjJzUGZnbVNGX1VUSzRwelE0bnVjWXpKR2hycml2aENaejlB?oc=5"
-    },
-    {
-      "title": "[CONCERT RECAP] NCT 127 Bring the Noize Back to Singapore with ‘NEO CITY: THE REDLINE’",
-      "outlet": "hellokpop",
-      "date": "2026-10-21",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHBRX0UyUlVLQklrVVpJQTU2akVwUEoxc2xyREN0R00tMXJHcGdpdFhBai1ibkJzLWRuMDdzUWZWRGdubnBXdC1kS3FSV080b05LeG1vNDAyUVBTb3Q5YU9IWWpTYTVJaXB3Ty1SaHJsbEdtQUVONUhvSEVGRHpUb3RmX2stcG4wVXVEVDUzWTJPaTBVRXRTWWFteXZDNVR0bmROTTR6WV9oQUlJWEQwZDUxVGQ?oc=5"
-    },
-    {
-      "title": "Stray Kids, ATEEZ, ENHYPEN, NCT 127, ALD1, CORTIS, And NEXZ Earn Circle Triple Million And Platinum Certifications",
-      "outlet": "Soompi",
-      "date": "2026-10-20",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM21Oa0dsTHhOMFk1LTAzVjAxbjR0cGhhNDRBeEs3UlIya2dSV2tyN2tWX3h1cURZX296YWVvT1pQdmRjQml5UlRpQjZtd0RRSkVseWxpSEtOQlp0QzBXYkxack0wcGxRZEhTOVdkOE4zTlhiQWp1LWVZcnpudERiTjRJZWp0dWFQM3V2ekRxMFhveFAzS0F3UHphVFZtUkRLV1p0anFla0toZUlDQi1KTjhTQTFfemlKTG5fVkRnOGVQX2c5WEpNZ1o3NF9ocUpwLUVrY1hFNlY2b1JmaTlDTnJteEQ?oc=5"
-    },
-    {
-      "title": "[NOTICE] 2027 NCT 127 SEASON’S GREETINGS SALES NOTICE",
-      "outlet": "Weverse",
-      "date": "2026-10-12",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpSWpTQzdIdXFfdHNCb052bXJaR3ZnMFFIaWVGdjlSSHY3Qlc0MnVzZlN4QWNLckRwUWlJZDkwbUMwQUpjS0RCMU5kRlZNVEE?oc=5"
-    },
-    {
-      "title": "Watch: NCT 127 Plays Truth Or Drink | Tipsy Kitchen",
-      "outlet": "BuzzFeed",
-      "date": "2026-10-09",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82TFpTV191OHFHaWNKMlBfSkxLTTc4OWRVSlVfeUlTOWtoMEFsV29JZTI0SFlvc1cxYmFPZGl5d0FhNDBGcktPWU1xOHF1LWVFeW9kS0V3?oc=5"
     }
   ],
   "bio": {
@@ -1098,12 +1098,6 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3FpWkk0S2dZWG96TWhfUUZrTlNicmVXb3NDdlQzRkxucTRBX05IcWFsX2Y2X0N5X0pYd05NZ3pNN3NFblhyMGdOTTA1bE9ISjdTY25QWHhLbzdjdTZiQWNUckdFeVVvWkgxWjlaSWZFTXQzUFd0NVN2UDNjVlJpQUpzaWk5UXV0Q0E2N2NXUFpZLUV2XzhmNl82NkpXS2liNnZVZHA2bjZheXhTRWR4UzJhRTNWNENieE9rN2FHOHU0TEVWRERabkRrbTE?oc=5"
     },
     {
-      "title": "After two years, NCT 127 reunited with Filipino fans for their \"Neo City – The Redline\" tour, delivering a nearly three-hour show packed with hit songs and high-energy performances. Full story in the comments section.",
-      "outlet": "Facebook",
-      "date": "2026-12-15",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMF9RZkd0V2tyaUtPUEVvTndzSnpON19UZGNGTzRsa1gxZTVwSGNSOGZialZJVkY3QlNjWkc2RUNCRTVEQWZYb01jNnJfVnZqX01zcVFlT1piaEY4MVg2S0IxQlVYWGV1czYxMjBuR0ZBMWstbkRsN1MyemdqaHpXbU0tTHNTY1BBblVDbHNPSlh5cVg2RWo2UkdyZ1FhWm5YZmQzSlMwNFlpcFQ4dEY3ZGk1ZlNMTTZsalBVOFU5RU9laVpyT005ckl0Vm1TV0FVYk9rOHRYYw?oc=5"
-    },
-    {
       "title": "Weekend Hangs: NCT 127's Redline concert, World Bazaar Festival, and more this Dec. 11 to 13",
       "outlet": "Philstar Life",
       "date": "2026-12-10",
@@ -1114,6 +1108,12 @@
       "outlet": "GMA Network",
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk?oc=5"
+    },
+    {
+      "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
+      "outlet": "Star Planet",
+      "date": "2026-11-13",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
     }
   ],
   "timeline": [
