@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T23:12:29.369Z",
+  "generated": "2026-12-24T06:21:43.398Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -851,10 +851,10 @@
   ],
   "news": [
     {
-      "title": "Watch: NCT127 Styling | Cowboy Yuta",
-      "outlet": "BuzzFeed",
-      "date": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5iY0R2MzlrOXFKc1dpT1NDYVZiMFJjbjVpY3pwdnBwOEE1cWZNWXlCLVZNMUhJNHFNVjBCUW15OWVxeTVZRWdRaUdwb3dPQlVnT1RQRWdB?oc=5"
+      "title": "[Photo] NCT 127 Celebrates Christmas in Black at SBS Gayo Daejeon",
+      "outlet": "매일경제",
+      "date": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00Qk9XX2I5YV9hZWxVdXBNcC1lTy1pNHRBZHFRZnRFc0ZyNjdCVEZiY3VCY3NFUXZKS0RxYzhkcG40LVBrb2FJWVUwTVV5M05w?oc=5"
     },
     {
       "title": "NCT 127 and NCT Dream Mark 10 Years With 2027 Global Push",
@@ -915,12 +915,6 @@
       "outlet": "Facebook",
       "date": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMF9RZkd0V2tyaUtPUEVvTndzSnpON19UZGNGTzRsa1gxZTVwSGNSOGZialZJVkY3QlNjWkc2RUNCRTVEQWZYb01jNnJfVnZqX01zcVFlT1piaEY4MVg2S0IxQlVYWGV1czYxMjBuR0ZBMWstbkRsN1MyemdqaHpXbU0tTHNTY1BBblVDbHNPSlh5cVg2RWo2UkdyZ1FhWm5YZmQzSlMwNFlpcFQ4dEY3ZGk1ZlNMTTZsalBVOFU5RU9laVpyT005ckl0Vm1TV0FVYk9rOHRYYw?oc=5"
-    },
-    {
-      "title": "NCT 127 lights up Manila with special fan signing event | GMA Entertainment",
-      "outlet": "GMA Network",
-      "date": "2026-12-13",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRXBOc2tJQlQzUDZVVWFmRk8yRXlkNWdURlpBd1pRSFFXNjhXLUFNSllwaTgtNzlTWFp4VktTRV9OZWFOZXMtd19DMDFzNDZkcVMzSHZmSGhfc0ZvV2h5RFZ1eGE1VVlDWkx3c3k3WXkyUUZtNUxkVnBSdS1FVjhvTjJoaXNIQjloemxhOExtQlVuSlh2RkMwYjVOQkJZcmxWemh3cHdmR1JYejlCVG9r0gG0AUFVX3lxTFBXWXZLZUhRcVpxb0FfTnI1dXJmY1VITmVuUEhQVHhRVlVlZ0JwMGNxS3AwZmNUcUdIVEpSNC1FcFhIMXo2bVlhOTJTa2RGUzVOazRsUUFhajZlb3duY0lMVjBueGdsWHdfWmdjX1dZd0Vxb1V2RnVVbVp0eXFmSXpKNzUxREVJb0pFUTlkZnZCM0tpRHM1ZW16Y0wyNXpwVmRrV0FoaUtlWkdPSW9Wd2VCdmJYYw?oc=5"
     },
     {
       "title": "NCT 127: 2 Baddies (Be Original Version) (Music Video 2022) - Photos",
@@ -993,6 +987,12 @@
       "outlet": "Weverse",
       "date": "2026-10-12",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpSWpTQzdIdXFfdHNCb052bXJaR3ZnMFFIaWVGdjlSSHY3Qlc0MnVzZlN4QWNLckRwUWlJZDkwbUMwQUpjS0RCMU5kRlZNVEE?oc=5"
+    },
+    {
+      "title": "Watch: NCT 127 Plays Truth Or Drink | Tipsy Kitchen",
+      "outlet": "BuzzFeed",
+      "date": "2026-10-09",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE82TFpTV191OHFHaWNKMlBfSkxLTTc4OWRVSlVfeUlTOWtoMEFsV29JZTI0SFlvc1cxYmFPZGl5d0FhNDBGcktPWU1xOHF1LWVFeW9kS0V3?oc=5"
     }
   ],
   "bio": {
@@ -1098,6 +1098,12 @@
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPX3FpWkk0S2dZWG96TWhfUUZrTlNicmVXb3NDdlQzRkxucTRBX05IcWFsX2Y2X0N5X0pYd05NZ3pNN3NFblhyMGdOTTA1bE9ISjdTY25QWHhLbzdjdTZiQWNUckdFeVVvWkgxWjlaSWZFTXQzUFd0NVN2UDNjVlJpQUpzaWk5UXV0Q0E2N2NXUFpZLUV2XzhmNl82NkpXS2liNnZVZHA2bjZheXhTRWR4UzJhRTNWNENieE9rN2FHOHU0TEVWRERabkRrbTE?oc=5"
     },
     {
+      "title": "After two years, NCT 127 reunited with Filipino fans for their \"Neo City – The Redline\" tour, delivering a nearly three-hour show packed with hit songs and high-energy performances. Full story in the comments section.",
+      "outlet": "Facebook",
+      "date": "2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMF9RZkd0V2tyaUtPUEVvTndzSnpON19UZGNGTzRsa1gxZTVwSGNSOGZialZJVkY3QlNjWkc2RUNCRTVEQWZYb01jNnJfVnZqX01zcVFlT1piaEY4MVg2S0IxQlVYWGV1czYxMjBuR0ZBMWstbkRsN1MyemdqaHpXbU0tTHNTY1BBblVDbHNPSlh5cVg2RWo2UkdyZ1FhWm5YZmQzSlMwNFlpcFQ4dEY3ZGk1ZlNMTTZsalBVOFU5RU9laVpyT005ckl0Vm1TV0FVYk9rOHRYYw?oc=5"
+    },
+    {
       "title": "Weekend Hangs: NCT 127's Redline concert, World Bazaar Festival, and more this Dec. 11 to 13",
       "outlet": "Philstar Life",
       "date": "2026-12-10",
@@ -1108,12 +1114,6 @@
       "outlet": "GMA Network",
       "date": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU3JHcEdtVFFrb2t6VWxDUFpOb2FwMWNWQnQ0cE1PcUVHVGdrQzF2a3p5Tk9fMkhuMVk1SjBxeVhyU3YxTnFPWFk0YWZEN1VuQUkyRTF6SHhTc216dFluT0lnaWE5bzlvZlZiUnFCdnpYZV85alh6bXpmdk04SERfX0J2MmRBcGFrNGJvRlJvaS05RnlFQ05Gc1FVM2tBYWQxWWxoblN3Q0xKLVUzd1JaT0lDQmc3VjgzSXRudXkzZEk?oc=5"
-    },
-    {
-      "title": "09 Jan: NCT 127 5TH TOUR ‘NEO CITY: KUALA LUMPUR – THE REDLINE’",
-      "outlet": "Star Planet",
-      "date": "2026-11-13",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5ic0w1cWZQZVp3SlExcmU3THQwM1Yya0dNLWlUZ0s0R1EyMG1IZjNwTVN6blFLcmFMUGd4TUV1bVdzNEFEX3RRSjFiRVFmMHd4emcxS2ZsRQ?oc=5"
     }
   ],
   "timeline": [
