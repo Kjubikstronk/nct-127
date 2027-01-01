@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T07:12:45.267Z",
+  "generated": "2027-01-01T20:00:43.117Z",
   "artist": {
     "name": "NCT 127",
     "hangul": "엔시티 127",
@@ -744,6 +744,13 @@
   ],
   "videos": [
     {
+      "id": "RyVjN7RjCGA",
+      "title": "DOYOUNG [동시녹음(SOUND OF MEMORIES)] Behind 4 BUS INTERVIEW",
+      "date": "2027-01-01",
+      "url": "https://www.youtube.com/watch?v=RyVjN7RjCGA",
+      "thumb": "https://i3.ytimg.com/vi/RyVjN7RjCGA/hqdefault.jpg"
+    },
+    {
       "id": "eQfQzp__rLs",
       "title": "going faster #TAEYONG #NCT #NCT127",
       "date": "2026-12-27",
@@ -840,16 +847,15 @@
       "date": "2026-12-13",
       "url": "https://www.youtube.com/watch?v=jCOZP8y2e1E",
       "thumb": "https://i3.ytimg.com/vi/jCOZP8y2e1E/hqdefault.jpg"
-    },
-    {
-      "id": "frxMbDugDH0",
-      "title": "응 그래 #HAECHAN #NCT #NCT127",
-      "date": "2026-12-12",
-      "url": "https://www.youtube.com/watch?v=frxMbDugDH0",
-      "thumb": "https://i3.ytimg.com/vi/frxMbDugDH0/hqdefault.jpg"
     }
   ],
   "news": [
+    {
+      "title": "5 3rd-Gen K-Pop Songs You Need On Your Winter Playlist",
+      "outlet": "The Honey POP",
+      "date": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZzMyRTViUnpIYzVqdmFNS21PUVJrclEzdUdSQTEtT21PS1RpUG52SXFLUmJNR19teTY0aGI3Uk9XTHpaX19Ra2dZVS1JSlZyZDJMQXl0cmpWdHlGMWd0cHp4MEgwSTVuaGc4aV91N0Etb0pwSzZFSXU0cDRFSWItVXZ4dGpRV2pWMzdsOW1GdWRPU1Jk?oc=5"
+    },
     {
       "title": "EXO split caps year of K-pop lineup exits",
       "outlet": "The Korea Times",
@@ -875,12 +881,6 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8zbUtYZm5VWjR4ZmZsbmIwSXJCZXJWWGNnQTBQdENDZmdiRVlZNk1FeXdQV3FyTW1lcGdpRDVTVFRSTjFyZFl5R0pJVmhwVTB3eVdhbjBqX1p3anNEYTUtdlBBZ3NobmFSZWZmTjFENV9mZw?oc=5"
     },
     {
-      "title": "Kartrider X Nct 127: Freeze (2021)",
-      "outlet": "IMDb",
-      "date": "2026-12-27",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2lISGgwb09FQW80ekxmRGRFc1dZeVh3Uy1YU2RGd2paT0t1NXA4eUZGUlNRODQyVDBaaFJaMWtiR0l5M1oyTkhvMFNNOEtEWi1jOEIybmtfQ0tfc2w5NE5sV2h5Z3ZXVUZVVk9JZVg1WjZMSXU4Uy0xVkFEQURUUS1OYzg?oc=5"
-    },
-    {
       "title": "NCT 127 Shows Off Irresistible Charm at '2026 SBS Gayo Daejeon 30th' Red Carpet",
       "outlet": "news.sbs.co.kr",
       "date": "2026-12-24",
@@ -897,6 +897,12 @@
       "outlet": "Weverse",
       "date": "2026-12-21",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10TnlwU3prUklvbEp1eWczZHZrSEplc3JSdXppZ19nQjRjV19zRmNuckVwak5Xenl5b2MyTUVROG9pcjE4ZFZXSnhudkZRd0QwNlhWSng3di0yVW8wN1E?oc=5"
+    },
+    {
+      "title": "[알림] NCT 127 The 7th Album [BLINGY] POP-UP OFFICIAL MERCHANDISE SALES DETAILS",
+      "outlet": "Weverse",
+      "date": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhaEhOU0Jhb3ZMdlNMbzhtTlJfbEdrWUNtUjhTVnEteXJfSkxjRU5yaDhpQWwySEFQZy1uSzQ3RWhzUUJzb1ZpSUtCOWhkMWkwQnBiUEtRMA?oc=5"
     },
     {
       "title": "NCT 127 brings ‘THE REDLINE’ heat to Manila, seals comeback with promise of OT7 reunion",
@@ -987,12 +993,6 @@
       "outlet": "Soompi",
       "date": "2026-10-20",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOM21Oa0dsTHhOMFk1LTAzVjAxbjR0cGhhNDRBeEs3UlIya2dSV2tyN2tWX3h1cURZX296YWVvT1pQdmRjQml5UlRpQjZtd0RRSkVseWxpSEtOQlp0QzBXYkxack0wcGxRZEhTOVdkOE4zTlhiQWp1LWVZcnpudERiTjRJZWp0dWFQM3V2ekRxMFhveFAzS0F3UHphVFZtUkRLV1p0anFla0toZUlDQi1KTjhTQTFfemlKTG5fVkRnOGVQX2c5WEpNZ1o3NF9ocUpwLUVrY1hFNlY2b1JmaTlDTnJteEQ?oc=5"
-    },
-    {
-      "title": "[NOTICE] 2027 NCT 127 SEASON’S GREETINGS SALES NOTICE",
-      "outlet": "Weverse",
-      "date": "2026-10-12",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBpSWpTQzdIdXFfdHNCb052bXJaR3ZnMFFIaWVGdjlSSHY3Qlc0MnVzZlN4QWNLckRwUWlJZDkwbUMwQUpjS0RCMU5kRlZNVEE?oc=5"
     }
   ],
   "bio": {
